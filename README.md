@@ -37,30 +37,6 @@ Transform "Welcome to Hooli's Dashboard" into "Welcome to Pied Piper's Dashboard
 
 **Pro tip**: Set up different configurations for different prospect types using the JSON import/export feature.
 
-## Perfect For
-
-- **Sales Teams**: Personalize demos for each prospect meeting
-- **Marketing**: Create targeted screenshots and videos  
-- **Customer Success**: Show relevant use cases during onboarding
-- **Pre-sales Engineers**: Quickly adapt technical demos
-- **Anyone** doing web-based product demonstrations
-
-## Installation
-
-**Option 1: Load from Files**
-1. Download or clone this repository
-2. Open Chrome → `chrome://extensions/`
-3. Enable "Developer mode" 
-4. Click "Load unpacked" → select the extension folder
-
-**Option 2: Chrome Web Store** (coming soon)
-
-## Privacy & Security
-
-🔒 **100% Local**: All data stays on your machine  
-🚫 **No Tracking**: We don't store, log, or transmit any information  
-✅ **Open Source**: Full transparency – inspect the code yourself  
-⚡ **Visual Only**: Only changes what you see, never modifies actual website data  
 
 ## Advanced Features
 
@@ -80,4 +56,4 @@ MIT License - feel free to modify, distribute, and use commercially.
 
 ---
 
-*From your friends at Upside* ❤️
+*From your friend Dan Ahmadi at Upside* ❤️
