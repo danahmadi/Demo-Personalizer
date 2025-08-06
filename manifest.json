@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Demo Personalizer",
+  "version": "2.0",
+  "description": "Instantly personalize web demos by replacing text on any webpage - perfect for sales teams and marketers",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["*://*/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/extension-inactive-16.png",
+      "48": "images/extension-inactive-48.png",
+      "128": "images/extension-inactive.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "images/extension-inactive-16.png",
+    "48": "images/extension-inactive-48.png",
+    "128": "images/extension-inactive.png"
+  }
+}

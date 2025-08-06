@@ -1,0 +1,422 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.container {
+  width: 300px;
+  padding: 15px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.config-gear {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 32px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.config-gear:hover {
+  background-color: #f0f0f0;
+}
+
+h1 {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 0;
+  color: #333;
+}
+
+.status-indicator {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.led {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #9ca3af; /* Grey when off */
+  transition: background-color 0.3s ease;
+}
+
+.led.active {
+  background-color: #22c55e; /* Green when on */
+  box-shadow: 0 0 8px #22c55e, 0 0 12px #22c55e;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 8px #22c55e, 0 0 12px #22c55e;
+  }
+  50% {
+    box-shadow: 0 0 12px #22c55e, 0 0 18px #22c55e;
+  }
+  100% {
+    box-shadow: 0 0 8px #22c55e, 0 0 12px #22c55e;
+  }
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#toggleButton {
+  background-color: #4CAF50;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+}
+
+#toggleButton.active {
+  background-color: #f44336;
+}
+
+#status {
+  margin-top: 10px;
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+  border-radius: 4px;
+  min-height: 18px;
+}
+
+.hidden {
+  display: none;
+}
+
+.success {
+  /* We're not using this class for normal display anymore */
+  display: none;
+}
+
+.error {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+/* New styles for multiple replacements */
+#replacements-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.replacement-pair {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: relative;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+  margin-bottom: 10px;
+}
+
+.first-pair {
+  /* Add specific styling for the first pair if needed */
+  padding-right: 10px; /* No need for extra space on right since no delete button */
+}
+
+/* Styles for disabled state */
+.read-only .replacement-pair {
+  background-color: #f9f9f9;
+  border-color: #e0e0e0;
+}
+
+input:disabled {
+  background-color: #f5f5f5;
+  color: #777;
+  cursor: not-allowed;
+  border-color: #ddd;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background-color: #b91c1c;
+}
+
+.remove-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.delete-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.add-replacement {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+#addReplacementButton {
+  background-color: #4caf50;
+  color: white;
+  width: 100%;
+}
+
+#addReplacementButton:hover {
+  background-color: #388e3c;
+}
+
+/* Domain setting styles */
+.domain-setting {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.domain-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.domain-favicon {
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  background-color: white;
+  padding: 2px;
+  border: 1px solid #e0e0e0;
+}
+
+.domain-input-container input {
+  flex: 1;
+}
+
+.help-text {
+  font-size: 11px;
+  color: #666;
+  margin-top: 3px;
+  line-height: 1.3;
+}
+
+.domain-setting.read-only {
+  background-color: #f9f9f9;
+  border-color: #e0e0e0;
+}
+
+/* Configuration panel styles */
+
+.config-panel {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.config-section {
+  margin-bottom: 20px;
+}
+
+.config-section:last-child {
+  margin-bottom: 0;
+}
+
+.config-section h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #333;
+  font-weight: bold;
+}
+
+.config-help {
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  color: #666;
+  line-height: 1.3;
+}
+
+.config-textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.config-textarea:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+#exportConfigButton, #importConfigButton {
+  background-color: #4CAF50;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+#exportConfigButton:hover, #importConfigButton:hover {
+  background-color: #388e3c;
+}
+
+#importConfigButton {
+  width: 100%;
+}
+
+/* JSON Editor styles */
+.json-editor {
+  width: 100%;
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  resize: vertical;
+  margin-bottom: 10px;
+  background-color: #f8f9fa;
+  line-height: 1.4;
+}
+
+.json-editor:focus {
+  outline: none;
+  border-color: #4CAF50;
+  background-color: #fff;
+}
+
+.json-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  width: calc(100% - 0px);
+  box-sizing: border-box;
+}
+
+#copyJsonButton {
+  background-color: #6b7280;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: calc(30% - 3px);
+  min-width: 70px;
+}
+
+#copyJsonButton:hover {
+  background-color: #4b5563;
+}
+
+#applyJsonButton {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: calc(70% - 7px);
+}
+
+#applyJsonButton:hover {
+  background-color: #388e3c;
+}
+
+.json-status {
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.json-status.success {
+  background-color: #e8f5e8;
+  color: #2e7d2e;
+  border: 1px solid #c3e6c3;
+}
+
+.json-status.error {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #ffcdd2;
+}

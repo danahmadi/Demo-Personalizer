@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Demo Personalizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <button id="configToggleButton" class="config-gear">&#9881;</button>
+      <h1>Demo Personalizer</h1>
+      <div class="status-indicator">
+        <div class="led" id="statusLed"></div>
+      </div>
+    </div>
+    <div id="mainContent">
+      <div class="domain-setting">
+        <div class="form-group">
+          <label for="domainPattern">Target Domain Pattern:</label>
+          <div class="domain-input-container">
+            <img id="domainFavicon" class="domain-favicon" src="" alt="" style="display: none;">
+            <input type="text" id="domainPattern" placeholder="e.g., *.upside.tech or example.com" value="*.upside.tech">
+          </div>
+          <div class="help-text">Use * as wildcard. Examples: *.example.com, example.com, subdomain.example.com<br>Simply enter * to make replacements everywhere</div>
+        </div>
+      </div>
+      <div id="replacements-container">
+        <div class="replacement-pair first-pair">
+          <div class="form-group">
+            <label for="originalText-0">Find:</label>
+            <input type="text" class="originalText" id="originalText-0" placeholder="e.g., Hooli">
+          </div>
+          <div class="form-group">
+            <label for="replacementText-0">Replace with:</label>
+            <input type="text" class="replacementText" id="replacementText-0" placeholder="e.g., Pied Piper">
+          </div>
+        </div>
+      </div>
+      <div class="add-replacement">
+        <button id="addReplacementButton">+ Add Another Replacement</button>
+      </div>
+      <div class="controls">
+        <button id="toggleButton">Activate</button>
+      </div>
+    </div>
+    
+    <div id="configPanel" class="config-panel hidden">
+      <div class="config-section">
+        <h3>Configuration Editor</h3>
+        <p class="config-help">View and edit your current configuration directly:</p>
+        <textarea id="jsonConfigEditor" class="json-editor" placeholder="Loading configuration..."></textarea>
+        <div class="json-controls">
+          <button id="copyJsonButton">Copy</button>
+          <button id="applyJsonButton">Apply</button>
+        </div>
+        <div id="jsonStatus" class="json-status hidden"></div>
+      </div>
+    </div>
+    
+    <div id="status" class="hidden"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
