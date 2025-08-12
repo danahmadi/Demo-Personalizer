@@ -16,10 +16,11 @@ Transform "Welcome to Hooli's Dashboard" into "Welcome to Pied Piper's Dashboard
 
 ### Step 1: Install
 1. Download this extension: https://github.com/danahmadi/Demo-Personalizer/archive/refs/heads/main.zip
-2. Go to `chrome://extensions/` in Chrome
-3. Turn on "Developer mode" (top right)
-4. Click "Load unpacked" and select the extension folder
-5. Pin the Demo Personalizer extension to your toolbar
+2. Unzip it!
+3. Go to `chrome://extensions/` in Chrome
+4. Turn on "Developer mode" (top right)
+5. Click "Load unpacked" and select the extension folder
+6. Pin the Demo Personalizer extension to your toolbar
 
 ### Step 2: Configure
 1. Click the Demo Personalizer icon
