@@ -15,7 +15,7 @@ Transform "Welcome to Hooli's Dashboard" into "Welcome to Pied Piper's Dashboard
 ## How to Use (60 seconds or less)
 
 ### Step 1: Install
-1. Download this extension 
+1. Download this extension: https://github.com/danahmadi/Demo-Personalizer/archive/refs/heads/main.zip
 2. Go to `chrome://extensions/` in Chrome
 3. Turn on "Developer mode" (top right)
 4. Click "Load unpacked" and select the extension folder
